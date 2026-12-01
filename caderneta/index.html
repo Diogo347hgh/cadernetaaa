@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Controle Financeiro</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h1>Controle Financeiro</h1>
+
+  <!-- Saldo -->
+  <div class="caixa">
+    <h2>Saldo: <span id="saldo">R$ 0,00</span></h2>
+    <p>Receitas: <span id="receitas">R$ 0,00</span></p>
+    <p>Despesas: <span id="despesas">R$ 0,00</span></p>
+  </div>
+
+  <!-- Formulario -->
+  <div class="caixa">
+    <h2>Adicionar</h2>
+
+    <p>Descrição:</p>
+    <input type="text" id="descricao">
+
+    <p>Valor:</p>
+    <input type="number" id="valor">
+
+    <p>Tipo:</p>
+    <select id="tipo">
+      <option value="receita">Receita</option>
+      <option value="despesa">Despesa</option>
+    </select>
+
+    <br>
+    <button onclick="adicionar()">Adicionar</button>
+  </div>
+
+  <!-- Lista -->
+  <div class="caixa">
+    <h2>Lista</h2>
+    <div id="lista"></div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

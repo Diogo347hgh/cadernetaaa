@@ -1,0 +1,65 @@
+body {
+  font-family: Arial;
+  background-color: #e8e8e8;
+  max-width: 500px;
+  margin: auto;
+  padding: 10px;
+}
+
+h1 {
+  text-align: center;
+  color: darkblue;
+}
+
+.caixa {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: green;
+  color: white;
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.item {
+  border-bottom: 1px solid gray;
+  padding: 8px 0;
+}
+
+.verde {
+  color: green;
+}
+
+.vermelho {
+  color: red;
+}
+
+.item button {
+  background-color: red;
+  width: auto;
+  padding: 5px;
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+/* para celular */
+@media (max-width: 400px) {
+  h1 {
+    font-size: 22px;
+  }
+}
